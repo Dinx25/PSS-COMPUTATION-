@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PSS Grade Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <header class="page-header">
+            <img src="image1.jpg" alt="Palawan Polytechnic College, Inc. Logo" class="header-logo">
+            <h1>PSS COMPUTATION GRADES</h1>
+            <img src="image2.jpg" alt="PPCI Scholastic Society Logo" class="header-logo">
+        </header>
+
+        <div class="controls">
+            <div class="control-group">
+                <label for="course">Course</label>
+                <select id="course">
+                    <option value="BSME">BS Mechanical Engineering (BSME)</option>
+                    <option value="BSCE">BS Civil Engineering (BSCE)</option>
+                    <option value="BSCA">BS Customs Administration (BSCA)</option>
+                    <option value="BSN">BS Nursing (BSN)</option>
+                    <option value="BSCS">BS Computer Science (BSCS)</option>
+                    <option value="BSED">BS Education (BSED)</option>
+                    <option value="BSHM">BS Hospitality Management (BSHM)</option>
+                </select>
+            </div>
+            <div class="control-group">
+                <label for="year">Year Level</label>
+                <select id="year">
+                    <option value="1">1st Year</option>
+                    <option value="2">2nd Year</option>
+                    <option value="3">3rd Year</option>
+                    <option value="4">4th Year</option>
+                </select>
+            </div>
+            <div class="control-group">
+                <label for="semester">Semester</label>
+                <select id="semester">
+                    <option value="1">1st Semester</option>
+                    <option value="2">2nd Semester</option>
+                    <option value="3">Summer</option>
+                </select>
+            </div>
+            <div class="control-group">
+                <label for="honor-level">Honor Threshold</label>
+                <select id="honor-level">
+                    <option value="with-honors">100%FTF </option>
+                    <option value="with-high-honors">PARTIAL MERIT </option>
+                    <option value="with-highest-honors">FULL MERIT</option>
+                    <option value="none">No Honors</option>
+                </select>
+            </div>
+        </div>
+
+        <h2>Enter Your Grades</h2>
+        <p class="grading-note">Note: Grading scale is 1.0 (highest) to 5.0 (lowest).</p>
+        <table id="gradesTable">
+            <thead>
+                <tr>
+                    <th>Course Code</th>
+                    <th>Course Title</th>
+                    <th>Units</th>
+                    <th>Grade</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+            <tbody>
+            </tbody>
+        </table>
+
+        <div class="summary-totals">
+            <div>Total Units: <span id="total-units">0</span></div>
+            <div>Total Grade Points: <span id="total-grade-points">0.00</span></div>
+        </div>
+
+        <div class="action-buttons">
+            <button onclick="addSubject()" class="btn-add">Add Subject</button>
+            <button onclick="resetCalculator()" class="btn-reset">Reset</button>
+        </div>
+
+        <div id="result">
+            Your GWA will be displayed here.
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
